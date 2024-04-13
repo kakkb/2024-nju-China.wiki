@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+# <!DOCTYPE html>
 <html lang="zh">
 <head>
     <meta charset="UTF-8">
@@ -20,16 +20,35 @@
     <main>
         <section>
             <h2>实验室简介</h2>
-            <p>我们的实验室专注于...（此处填写具体内容）。</p>
+            <p>我们的实验室专注于...（具体内容）。</p>
         </section>
         <section>
             <h2>最新动态</h2>
-            <p>最近的研究成果或活动...（此处填写具体内容）。</p>
+            <p>最近的研究成果或活动...（具体内容）。</p>
         </section>
     </main>
     <footer>
-        <p>版权所有 © 实验室名称</p>
+        <p>版权所有 © NJU-China</p>
     </footer>
     <script src="assets/js/script.js"></script>
 </body>
-</html>
+</html>body {
+    font-family: Arial, sans-serif;
+}
+header, footer {
+    background-color: #f8f9fa;
+    padding: 10px 20px;
+    text-align: center;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin-right: 10px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: #007bff;
+}
