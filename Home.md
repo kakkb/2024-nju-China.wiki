@@ -32,7 +32,8 @@
     </footer>
     <script src="assets/js/script.js"></script>
 </body>
-</html>body {
+</html>
+body {
     font-family: Arial, sans-serif;
 }
 header, footer {
@@ -52,3 +53,6 @@ nav ul li a {
     text-decoration: none;
     color: #007bff;
 }
+document.addEventListener('DOMContentLoaded', function() {
+    alert("欢迎访问我们的实验室网站!");
+});
