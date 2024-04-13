@@ -2,12 +2,12 @@
 <html lang="zh">
 <head>
     <meta charset="UTF-8">
-    <title>实验室网站</title>
+    <title>NJU-China实验中心</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <header>
-        <h1>欢迎来到我们的实验室</h1>
+        <h1>welcome</h1>
         <nav>
             <ul>
                 <li><a href="index.html">首页</a></li>
